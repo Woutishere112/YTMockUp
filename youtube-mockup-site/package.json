@@ -1,0 +1,17 @@
+{
+  "name": "youtube-mockup-site",
+  "version": "1.0.0",
+  "description": "A mockup site simulating the YouTube video watching environment.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "open src/index.html"
+  },
+  "keywords": [
+    "youtube",
+    "mockup",
+    "video",
+    "iframe"
+  ],
+  "author": "",
+  "license": "ISC"
+}
